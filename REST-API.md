@@ -22,7 +22,7 @@
 }
 ```
 
-UserInfo:
+#### UserInfo:
 ```
 {
   "name": "Jack Black",
