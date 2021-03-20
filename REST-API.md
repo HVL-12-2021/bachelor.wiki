@@ -1,6 +1,6 @@
 | Path             | Parameters                           | Method         | Return type    | Describtion   
 | ---------------- | ------------------------------------ | -------------- | -------------- | ------------- 
-| /userinfo        |                                      | GET            | UserInfo       | 
+| /customer        |                                      | GET            | Customer       | 
 | /vendors         |                                      | GET            | Vendor[]       | 
 | /v/subscriptions |                                      | GET            | Subscription[] | 
 | /c/subscriptions |                                      | GET            | Subscription[] | 
@@ -12,7 +12,7 @@
 | /delivery        | CustomerId, time                     | GET/PUT/DELETE | Delivery       | 
 
 ### JSON format for types:
-#### UserInfo:
+#### Customer:
 ```
 {
   "name": "Jane Doe",
