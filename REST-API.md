@@ -17,18 +17,16 @@
 {
   "name": "Jane Doe",
   "address": "Haugen 13",
-  "phone": "123456",
-  "vendor": false
+  "phone": "123456"
 }
 ```
 
-#### UserInfo:
+#### Vendor:
 ```
 {
   "name": "Jack Black",
-  "address": "Haugen 13",
+  "address": "Blokken 9",
   "phone": "123456",
-  "vendor": true,
   "schedule": [
     {
       "id": "1"
