@@ -11,43 +11,50 @@
 | /c/deliveries    | Start time, end time                 | GET            | Delivery[]     | User is a customer, returns all deliveries for that user in a given time period. 
 | /delivery        | CustomerId, time                     | GET/PUT/DELETE | Delivery       | 
 
-JSON format for types:
-UserInfo:
+### JSON format for types:
+#### UserInfo:
+```
 {
-  name: 'Jane Doe',
-  address: 'Haugen 13',
-  phone: '123456',
-  vendor: false
+  "name": "Jane Doe",
+  "address": "Haugen 13",
+  "phone": "123456",
+  "vendor": false
 }
+```
 
 UserInfo:
+```
 {
-  name: 'Jack Black',
-  address: 'Haugen 13',
-  phone: '123456',
-  vendor: true,
-  schedule: [
+  "name": "Jack Black",
+  "address": "Haugen 13",
+  "phone": "123456",
+  "vendor": true,
+  "schedule": [
     {
-      id: '1'
-      day: 'tuesday',
-      time: '10'
-      menu: 'Veggie lunch'
+      "id": "1"
+      "day": "tuesday",
+      "time": "10"
+      "menu": "Veggie lunch"
     }
   ]
 }
+```
 
-Subscription:
+#### Subscription:
+```JSON
 {
-  vendorId: 'lunsjdamen@foodie.yum',
-  customerId: 'ingrid@unicorn.yay',
-  approved: true,
-  paused: false,
-  schedule: ['1', '2']
+  "vendorId": "lunsjdamen@foodie.yum",
+  "customerId": "ingrid@unicorn.yay",
+  "approved": true,
+  "paused": false,
+  "schedule": ["1", "2"]
 }
+```
 
-Delivery:
-{
-  time: '2018-12-10T13:49:51.141Z'
-  menu: 'dinner'
+#### Delivery:
+```{
+  "time": "2018-12-10T13:49:51.141Z"
+  "menu": "dinner"
 }
+```
   
