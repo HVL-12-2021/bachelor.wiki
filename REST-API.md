@@ -5,11 +5,13 @@
 | /v/subscriptions |                                      | GET            | Subscription[] | 
 | /c/subscriptions |                                      | GET            | Subscription[] | 
 | /v/subscription  | CustomerId                           | GET/PUT/DELETE | Subscription   | Approved 
-| /c/subscription  | VendorId                             | GET/PUT/DELETE | Subscription   | Paused, change schedule, delete
+| /c/subscription  | VendorId                             | GET/PUT/DELETE | Subscription   | Create, pause, change schedule, delete
 | /v/deliveries    | Start time, end time                 | GET            | Delivery[]     | Returns all deliveries for given time period for all subscribers. 
 | /v/deliveries    | CustomerId, number of new deliveries | POST           | Delivery[]     | Adds new deliveries to a given customer. 
 | /c/deliveries    | Start time, end time                 | GET            | Delivery[]     | User is a customer, returns all deliveries for that user in a given time period. 
 | /delivery        | CustomerId, time                     | GET/PUT/DELETE | Delivery       | 
+
+<br>
 
 ### JSON format for types:
 #### Customer:
