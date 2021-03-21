@@ -1,1 +1,3 @@
-Welcome to the bachelor wiki!
+Welcome to the bachelor wiki! 
+- Description of the project (the goal and motivation of the project)
+- Describtion of the design
