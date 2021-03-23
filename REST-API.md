@@ -1,6 +1,6 @@
 | Path             | Parameters                           | Method         | Return type    | Describtion   
 | ---------------- | ------------------------------------ | -------------- | -------------- | ------------- 
-| /customer        |                                      | GET            | Customer       | 
+| /customer        |                                      | GET/DELETE     | Customer       | 
 | /vendors         |                                      | GET            | Vendor[]       | 
 | /v/subscriptions |                                      | GET            | Subscription[] | 
 | /c/subscriptions |                                      | GET            | Subscription[] | 
