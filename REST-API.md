@@ -54,8 +54,9 @@
 #### Delivery:
 ```
 {
-  "time": "2018-12-10T13:49:51.141Z"
-  "menu": "dinner"
+  "time": "2018-12-10T13:49:51.141Z",
+  "menu": "dinner",
+  "cancelled": false
 }
 ```
   
