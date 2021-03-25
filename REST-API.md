@@ -1,6 +1,6 @@
 | Path             | Parameters                           | Method         | Return type    | Describtion   
 | ---------------- | ------------------------------------ | -------------- | -------------- | ------------- 
-| /customer        |                                      | GET/PUT/DELETE | Customer       | 
+| /userprofile     |                                      | GET/PUT/DELETE | UserProfile    | 
 | /vendors         |                                      | GET            | Vendor[]       | 
 | /v/subscriptions |                                      | GET            | Subscription[] | 
 | /c/subscriptions |                                      | GET            | Subscription[] | 
@@ -14,7 +14,7 @@
 <br>
 
 ### JSON format for types:
-#### Customer:
+#### UserProfile:
 ```
 {
   "name": "Jane Doe",
