@@ -19,7 +19,8 @@
 {
   "name": "Jane Doe",
   "address": "Haugen 13",
-  "phone": "123456"
+  "phone": "123456",
+  "email": "synne@birthdaygirl.yay"
 }
 ```
 
