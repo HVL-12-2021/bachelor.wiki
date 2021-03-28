@@ -1,4 +1,4 @@
-| Path             | Parameters                           | Method         | Return type    | Describtion   
+| Path             | Parameters                           | Method         | Return type    | Description   
 | ---------------- | ------------------------------------ | -------------- | -------------- | ------------- 
 | /userprofile     |                                      | GET/PUT/DELETE | Userprofile    | 
 | /vendors         |                                      | GET            | Vendor[]       | 
