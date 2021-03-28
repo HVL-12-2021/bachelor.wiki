@@ -17,8 +17,7 @@
 #### Userprofile:
 ```
 {
-  "firstname": "Jane",
-  "lastname":  "Doe",
+  "fullname": "Jane Doe",
   "address": "Haugen 13",
   "phone": "123456",
   "email": "jane@doe.com"
@@ -28,8 +27,7 @@
 #### Vendor:
 ```
 {
-  "firstname": "Jack",
-  "lastname": "Black",
+  "fullname": "Jack Black",
   "address": "Blokken 9",
   "phone": "123456",
   "schedule": [
