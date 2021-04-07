@@ -1,6 +1,7 @@
 | Path             | Parameters                           | Method         | Return type    | Description   
 | ---------------- | ------------------------------------ | -------------- | -------------- | ------------- 
 | /userprofile     |                                      | GET/PUT/DELETE | Userprofile    | 
+| /vendor          |                                      | GET/PUT/DELETE | Vendor         | 
 | /vendors         |                                      | GET            | Vendor[]       | 
 | /v/subscriptions |                                      | GET            | Subscription[] | 
 | /u/subscriptions |                                      | GET            | Subscription[] | 
