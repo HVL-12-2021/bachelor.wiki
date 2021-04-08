@@ -11,6 +11,7 @@
 | /v/deliveries    | CustomerId, number of new deliveries | POST           | Delivery[]     | Adds new deliveries to a given customer. 
 | /u/deliveries    | Start time, end time                 | GET            | Delivery[]     | User is a customer, returns all deliveries for that user in a given time period. 
 | /delivery        | CustomerId, time                     | GET/PUT/DELETE | Delivery       | 
+| /firstdelivery   | VendorId                             | GET            | Date           | Returns first possible delivery date for given vendor
 
 <br>
 
