@@ -76,6 +76,19 @@
 }
 ```
 
+#### VendorSubscription:
+```JSON
+{
+  "vendorId": "lunsjdamen@foodie.yum",
+  "company": "Lunsj på hjul",
+  "approved": true,
+  "paused": false,
+  "schedule": ["1", "2"],
+  "noOfMeals": 1,
+  "box": "Engangsboks"
+}
+``` 
+
 #### Delivery:
 ```
 {
