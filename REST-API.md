@@ -22,21 +22,23 @@
   "fullname": "Jane Doe",
   "address": "Haugen 13",
   "phone": "123456",
-  "email": "jane@doe.com"
+  "email": "jane@doe.com",
+  "allergies": ["løk", "melk"]
 }
 ```
 
 #### Vendor:
 ```
 {
+  "company": "Black's Cookery",
   "fullname": "Jack Black",
   "address": "Blokken 9",
   "phone": "123456",
   "schedule": [
     {
-      "id": "1"
+      "id": "1",
       "day": "tuesday",
-      "time": "10"
+      "time": "10",
       "menu": "Veggie lunch"
     }
   ]
@@ -50,14 +52,18 @@
   "userId": "ingrid@unicorn.yay",
   "approved": true,
   "paused": false,
-  "schedule": ["1", "2"]
+  "schedule": ["1", "2"],
+  "noOfMeals": 1,
+  "box": "Engangsboks"
 }
 ```
 
 #### Delivery:
 ```
 {
-  "time": "2018-12-10T13:49:51.141Z",
+  "vendorId": "lunsjdamen@foodie.yum",
+  "userId": "ingrid@unicorn.yay",
+  "deliverytime": "2018-12-10T13:49:51.141Z",
   "menu": "dinner",
   "cancelled": false, 
   "paid": false
