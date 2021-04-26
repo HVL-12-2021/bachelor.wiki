@@ -58,6 +58,24 @@
 }
 ```
 
+#### UserSubscription:
+```JSON
+{
+  "vendorId": "lunsjdamen@foodie.yum",
+  "userId": "ingrid@unicorn.yay",
+  "approved": true,
+  "paused": false,
+  "schedule": ["1", "2"],
+  "noOfMeals": 1,
+  "box": "Engangsboks",
+  "fullname": "Jane Doe",
+  "address": "Haugen 13",
+  "phone": "123456",
+  "email": "jane@doe.com",
+  "allergies": ["løk", "melk"]
+}
+```
+
 #### Delivery:
 ```
 {
