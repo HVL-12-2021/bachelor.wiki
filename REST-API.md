@@ -9,6 +9,7 @@
 | /u/subscription  | VendorId                             | GET/PUT/DELETE | Subscription   | Create, pause, change schedule, delete
 | /v/deliveries    | Start time, end time                 | GET            | Delivery[]     | Returns all deliveries for given time period for all subscribers. 
 | /v/deliveries    | CustomerId, number of new deliveries, start date | POST           | Delivery[]     | Adds new deliveries to a given customer. 
+| /v/deliveries    | Delivery[]                           | PUT            | Delivery[]     | User is a vendor that needs to cancel several deliveries
 | /u/deliveries    | Start time, end time                 | GET            | Delivery[]     | User is a customer, returns all deliveries for that user in a given time period. 
 | /delivery        | CustomerId, time                     | GET/PUT/DELETE | Delivery       | 
 | /unpaidDeliveries| UserId, afterDate?, month            | GET            | number         | Returns number of deliveries for next billing period
