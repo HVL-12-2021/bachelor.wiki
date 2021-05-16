@@ -13,6 +13,7 @@
 | /u/deliveries    | Start time, end time                 | GET            | Delivery[]     | User is a customer, returns all deliveries for that user in a given time period. 
 | /delivery        | CustomerId, time                     | GET/PUT/DELETE | Delivery       | 
 | /unpaidDeliveries| UserId, afterDate?, month            | GET            | number         | Returns number of deliveries for next billing period
+| /v/deliveryDetails | Start time, end time               | GET            | DeliveryDetail[] | Returns subscription details per delivery
 
 <br>
 
