@@ -14,6 +14,7 @@
 | /delivery        | CustomerId, time                     | GET/PUT/DELETE | Delivery       | 
 | /unpaidDeliveries| UserId, afterDate?, month            | GET            | number         | Returns number of deliveries for next billing period
 | /v/deliveryDetails | Start time, end time               | GET            | DeliveryDetail[] | Returns subscription details per delivery
+| /cancelDeliveries | Delivery[]                          | POST           |               | Lets users and vendor cancel one or more deliveries
 
 <br>
 
